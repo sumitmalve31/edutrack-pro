@@ -1,0 +1,28 @@
+<link rel="stylesheet" href="css/style.css">
+
+<div class="sidebar">
+  <h2>EduTrack</h2>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="attendance.html">Attendance</a>
+</div>
+
+<div class="main">
+
+  <div class="card">
+    <h3>Take Attendance</h3>
+
+    <input id="subjectId" placeholder="Subject ID">
+    <input id="date" placeholder="YYYY-MM-DD">
+
+    <div id="studentCheckbox"></div>
+
+    <button class="primary" onclick="submitAttendance()">Submit</button>
+  </div>
+
+</div>
+
+<script src="js/app.js"></script>
+<script>
+checkAuth();
+loadStudentsForAttendance();
+</script>

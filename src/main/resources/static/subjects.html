@@ -1,0 +1,33 @@
+<link rel="stylesheet" href="css/style.css">
+
+<div class="sidebar">
+  <h2>EduTrack</h2>
+  <a href="dashboard.html">Dashboard</a>
+  <a href="students.html">Students</a>
+  <a href="subjects.html">Subjects</a>
+</div>
+
+<div class="main">
+
+  <div class="card">
+    <h3>Add Subject</h3>
+
+    <input id="subName" placeholder="Name">
+    <input id="code" placeholder="Code">
+
+    <button class="success" onclick="addSubject()">Add</button>
+  </div>
+
+  <div class="card" style="margin-top:20px;">
+    <h3>Subjects</h3>
+
+    <ul id="subjectList"></ul>
+  </div>
+
+</div>
+
+<script src="js/app.js"></script>
+<script>
+checkAuth();
+loadSubjects();
+</script>
